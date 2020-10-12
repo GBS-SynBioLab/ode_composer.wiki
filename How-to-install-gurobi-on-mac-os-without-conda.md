@@ -52,4 +52,4 @@ for v in m.getVars():
 print('Obj: %g' % obj.getValue())
 ```
 If there's no error, gurobi has been successfully installed
-(Provided that you have a valid gurobi license!)
+(Provided that you have a valid [gurobi license](https://www.gurobi.com/downloads/end-user-license-agreement-academic/)!)

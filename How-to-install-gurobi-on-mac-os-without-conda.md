@@ -53,3 +53,7 @@ print('Obj: %g' % obj.getValue())
 ```
 If there's no error, gurobi has been successfully installed
 (Provided that you have a valid [gurobi license](https://www.gurobi.com/downloads/end-user-license-agreement-academic/)!)
+
+## troubleshooting
+On Linux, environmental variables are also needed for bash
+https://stackoverflow.com/questions/42798173/how-to-resolve-importerror-in-gurobi 
